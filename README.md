@@ -1,5 +1,7 @@
 # Pagila Rental Database Analysis | PostgreSQL
 
+![Cover image](pagila_cover.png)
+
 ## Introduction
 This project analyzes the Pagila database, a sample PostgreSQL database for a movie rental business. It contains information on customers, films, film categories, actors, inventory, stores, rentals and payments.
 
